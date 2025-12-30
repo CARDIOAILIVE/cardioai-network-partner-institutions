@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partner Academic Institutions - Cardio AI Global Leadership Program</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #2C5F7D;
+            --secondary-blue: #1B5A8A;
+            --light-blue: #52B5E5;
+            --accent-red: #FF6B6B;
+            --success-green: #2C5F2D;
+            --background: #FFFFFF;
+            --page-bg: #F8F9FA;
+            --text-dark: #212529;
+            --text-light: #6C757D;
+            --border: #DEE2E6;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--page-bg);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--light-blue) 0%, var(--primary-blue) 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .section-description {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto 60px auto;
+            text-align: center;
+        }
+
+        .institution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .institution-card {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-top: 4px solid var(--primary-blue);
+        }
+
+        .institution-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .institution-header {
+            margin-bottom: 20px;
+        }
+
+        .institution-name {
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .institution-location {
+            color: var(--text-light);
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .institution-description {
+            color: var(--text-dark);
+            line-height: 1.8;
+            margin: 15px 0;
+        }
+
+        .collaboration-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .collaboration-list li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .collaboration-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-green);
+            font-weight: 700;
+        }
+
+        .stats-box {
+            background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .stats-box h3 {
+            color: var(--success-green);
+            margin-bottom: 20px;
+        }
+
+        .stats-row {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .stat-item {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--success-green);
+        }
+
+        .stat-label {
+            color: var(--text-dark);
+            margin-top: 5px;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: var(--accent-red);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        .btn-primary {
+            background: var(--primary-blue);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .institution-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>🎓 Partner Academic Institutions</h1>
+            <p>Collaborating with 50+ leading universities worldwide</p>
+        </div>
+    </div>
+
+    <section class="container">
+        <h2 class="section-title">Academic Excellence Network</h2>
+        <p class="section-description">
+            Our partnerships with top-tier academic institutions worldwide provide access to 
+            cutting-edge research, world-class faculty, and continuous learning opportunities.
+        </p>
+
+        <div class="stats-box">
+            <h3>Partnership Impact</h3>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Partner Universities</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Joint Research Projects</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Visiting Faculty</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="institution-grid">
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">Stanford University</h3>
+                    <div class="institution-location">📍 Stanford, California, USA</div>
+                </div>
+                <p class="institution-description">
+                    World leader in AI research and cardiovascular innovation. Home to Stanford 
+                    Cardiovascular Institute and Center for Artificial Intelligence in Medicine.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Joint research in cardiac imaging AI</li>
+                    <li>Guest faculty from School of Medicine</li>
+                    <li>Access to AI research labs</li>
+                    <li>Student exchange programs</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">MIT</h3>
+                    <div class="institution-location">📍 Cambridge, Massachusetts, USA</div>
+                </div>
+                <p class="institution-description">
+                    Premier technology institution with groundbreaking work in machine learning 
+                    and healthcare AI through MIT CSAIL and Koch Institute.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Advanced ML curriculum development</li>
+                    <li>Technical workshops and bootcamps</li>
+                    <li>Innovation lab partnerships</li>
+                    <li>Research collaboration opportunities</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">Johns Hopkins University</h3>
+                    <div class="institution-location">📍 Baltimore, Maryland, USA</div>
+                </div>
+                <p class="institution-description">
+                    Leading medical institution with world-renowned cardiology program and 
+                    digital health innovation center.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Clinical AI implementation case studies</li>
+                    <li>Faculty from School of Medicine</li>
+                    <li>Hospital site visits and rotations</li>
+                    <li>Collaborative research initiatives</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">University of Oxford</h3>
+                    <div class="institution-location">📍 Oxford, United Kingdom</div>
+                </div>
+                <p class="institution-description">
+                    Historic institution leading European AI research in healthcare through 
+                    the Institute of Biomedical Engineering.
+                </p>
+                <ul class="collaboration-list">
+                    <li>European regulatory insights</li>
+                    <li>Population health AI research</li>
+                    <li>Ethics and policy development</li>
+                    <li>International collaboration network</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">ETH Zurich</h3>
+                    <div class="institution-location">📍 Zurich, Switzerland</div>
+                </div>
+                <p class="institution-description">
+                    Leading European technical university with cutting-edge AI and robotics 
+                    programs applied to medical technology.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Technical AI curriculum input</li>
+                    <li>Medical robotics partnerships</li>
+                    <li>Swiss innovation ecosystem access</li>
+                    <li>Research exchange programs</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">Imperial College London</h3>
+                    <div class="institution-location">📍 London, United Kingdom</div>
+                </div>
+                <p class="institution-description">
+                    Renowned for excellence in science, engineering, medicine and business 
+                    with strong focus on healthcare AI.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Clinical data science programs</li>
+                    <li>NHS partnership insights</li>
+                    <li>Business innovation research</li>
+                    <li>European health tech ecosystem</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">National University of Singapore</h3>
+                    <div class="institution-location">📍 Singapore</div>
+                </div>
+                <p class="institution-description">
+                    Asia's leading university with world-class medical school and AI research 
+                    centers focused on population health.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Asia-Pacific healthcare insights</li>
+                    <li>Population health AI research</li>
+                    <li>Smart hospital innovation</li>
+                    <li>Regional network development</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">Karolinska Institute</h3>
+                    <div class="institution-location">📍 Stockholm, Sweden</div>
+                </div>
+                <p class="institution-description">
+                    Sweden's premier medical university and home of the Nobel Prize in 
+                    Physiology or Medicine.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Cardiovascular research collaboration</li>
+                    <li>Nordic healthcare model insights</li>
+                    <li>Clinical trial methodologies</li>
+                    <li>International research partnerships</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">University of Toronto</h3>
+                    <div class="institution-location">📍 Toronto, Canada</div>
+                </div>
+                <p class="institution-description">
+                    Canada's top university with pioneering AI research through the Vector 
+                    Institute and strong medical program.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Deep learning expertise</li>
+                    <li>Canadian healthcare system insights</li>
+                    <li>Vector Institute partnerships</li>
+                    <li>AI ethics and governance</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">Tsinghua University</h3>
+                    <div class="institution-location">📍 Beijing, China</div>
+                </div>
+                <p class="institution-description">
+                    China's leading university with world-class engineering and AI programs, 
+                    driving innovation in healthcare technology.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Chinese healthcare market insights</li>
+                    <li>AI technology development</li>
+                    <li>Large-scale population studies</li>
+                    <li>Asia expansion strategies</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">University of Melbourne</h3>
+                    <div class="institution-location">📍 Melbourne, Australia</div>
+                </div>
+                <p class="institution-description">
+                    Australia's top university with strong medical school and digital health 
+                    innovation programs.
+                </p>
+                <ul class="collaboration-list">
+                    <li>Australia-Pacific healthcare insights</li>
+                    <li>Telehealth and remote care AI</li>
+                    <li>Research collaboration network</li>
+                    <li>Regional innovation ecosystem</li>
+                </ul>
+            </div>
+
+            <div class="institution-card">
+                <div class="institution-header">
+                    <h3 class="institution-name">Charité – Universitätsmedizin Berlin</h3>
+                    <div class="institution-location">📍 Berlin, Germany</div>
+                </div>
+                <p class="institution-description">
+                    One of Europe's largest university hospitals with extensive cardiovascular 
+                    research and AI integration programs.
+                </p>
+                <ul class="collaboration-list">
+                    <li>German healthcare system insights</li>
+                    <li>Clinical AI implementation</li>
+                    <li>European research networks</li>
+                    <li>Medical device innovation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>🎓 Learn with the Best</h3>
+        <p>Access world-class faculty and research from leading institutions</p>
+        <div style="margin-top: 30px;">
+            <a href="https://cardioai-leadership-program.vercel.app/" class="btn btn-primary">Apply Now</a>
+            <a href="mailto:support@cardioailive.com" class="btn">Contact Us</a>
+        </div>
+        <div style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.2);">
+            <p>📧 Email: support@cardioailive.com</p>
+            <p style="margin-top: 10px;">📱 Phone: +1 (614) 967-8728</p>
+            <p style="margin-top: 10px;">🌐 Website: www.cardioailive.com</p>
+        </div>
+        <p style="margin-top: 40px; opacity: 0.7; font-size: 0.9rem;">
+            © 2024 Cardio AI Global Leadership Program. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>
